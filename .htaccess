@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Mengakses file upload Laravel
+RewriteRule ^storage/(.*)$ /storage/app/public/$1 [L]
+
+# Mengarahkan semua permintaan ke folder public
+RewriteRule (.*) /public/$1 [L]
